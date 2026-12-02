@@ -5,27 +5,51 @@
 //5.le score du joueur est affiché avec des félicitations
 
 // Je crée une question
-let question = "quel est la capitale de la France";
+let question1 = "quel est la capitale de la France";
 
 // je crée une variable appelé reponse pour que le joueur réponde à ma question
-let reponse = prompt(question)
+let reponse1 = prompt(question1)
 
 //si réponse à la question est juste, la validée
 //si la réponse est fausse, alors affiche invalidé
 
-if (reponse === "Paris") {
+if (reponse1 === "Paris") {
     alert("Reponse valide");
 }else{
     alert("Reponse invalide");
 }
 
+
 // Poser une autre question :
 // Quelle est la couleur du terrain de foot
 // vert
+let question2 = "quelle est la couleur du terrain de foot";
+
+if (reponse2 === "Vert") {
+    alert("Reponse valide");
+}else{
+    alert("Reponse invalide");
+}
+
+
+
 // quel instrument de musique tu préfère
 // Ocarina
+let question3 = "quel instrument de musique";
 
-let mood =["😊","😐","😒","😴"]
+if (reponse3 = "Ocarina") {
+  alert("Reponse valide");
+}else{
+    alert("Reponse invalide");
+}   
+
+
+
+
+
+
+
+
 
 for(let i=0; i<= mood.length-1; i++){
     // a chaque etape j'affiche l'element de mon tableau qui est a la position i
