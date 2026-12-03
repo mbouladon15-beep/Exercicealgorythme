@@ -20,28 +20,16 @@ if (reponse1 === "Paris") {
 }
 
 
-// Poser une autre question :
+
 // Quelle est la couleur du terrain de foot
 // vert
-let question2 = "quelle est la couleur du terrain de foot";
-
-if (reponse2 === "Vert") {
-    alert("Reponse valide");
-}else{
-    alert("Reponse invalide");
-}
 
 
 
-// quel instrument de musique tu préfère
+
+// quel instrument de musique que tu préfère
 // Ocarina
-let question3 = "quel instrument de musique";
-
-if (reponse3 = "Ocarina") {
-  alert("Reponse valide");
-}else{
-    alert("Reponse invalide");
-}   
+  
 
 
 
@@ -51,7 +39,4 @@ if (reponse3 = "Ocarina") {
 
 
 
-for(let i=0; i<= mood.length-1; i++){
-    // a chaque etape j'affiche l'element de mon tableau qui est a la position i
-    console.log(mood[i])
-}
+
